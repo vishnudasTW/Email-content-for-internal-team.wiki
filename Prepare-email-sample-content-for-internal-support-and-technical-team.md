@@ -1,4 +1,4 @@
-# Scenario 1: Prepare an email to inform the internal team about the Priority 1 incident.
+# Scenario 1: Prepare an email to inform the internal team about Priority 1 incident.
 
 **Subject: Potential Impact on Products/Services due to Priority 1 incident**
 
